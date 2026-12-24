@@ -1,0 +1,12 @@
+# Large dataset & local tooling (do not push)
+Original/
+Ground Truth/
+oracleJdk-27/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Generated reports
+*.csv
