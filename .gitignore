@@ -1,6 +1,4 @@
-# Large dataset & local tooling (do not push)
-Original/
-Ground Truth/
+# Local JDK tooling (do not push)
 oracleJdk-27/
 
 # Python cache
