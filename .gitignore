@@ -1,5 +1,13 @@
-# Local JDK tooling (do not push)
+# Large dataset & archives (do not push)
+Original/
+Ground Truth/
+*.rar
+*.zip
 oracleJdk-27/
+
+# Frontend build / deps
+node_modules/
+.next/
 
 # Python cache
 __pycache__/
